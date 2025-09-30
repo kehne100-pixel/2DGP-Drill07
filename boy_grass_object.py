@@ -1,7 +1,7 @@
 from pico2d import *
 import random
 
-# Ball class
+
 class Ball:
     def __init__(self):
         if random.randint(0, 1) == 0:
@@ -24,7 +24,7 @@ class Ball:
         self.image.draw(self.x, self.y)
 
 
-# Grass class
+
 class Grass:
     def __init__(self):
         self.image = load_image('grass.png')
@@ -36,7 +36,7 @@ class Grass:
         self.image.draw(400, 30)
 
 
-# Boy class
+
 class Boy:
     def __init__(self):
         self.x = random.randint(100, 700)
@@ -56,7 +56,7 @@ class Boy:
         self.image.clip_draw(self.frame * frame_width, 0, frame_width, frame_height, self.x, self.y)
 
 
-# Zombie class
+
 class Zombie:
     def __init__(self):
         self.x, self.y = 100, 170
@@ -76,7 +76,7 @@ class Zombie:
                              self.x, self.y, frame_width // 2, frame_height // 2)
 
 
-# Game loop functions
+
 def handle_events():
     global running
     events = get_events()
@@ -112,7 +112,6 @@ def render_world():
     update_canvas()
 
 
-# Main
 open_canvas()
 running = True
 world = []
