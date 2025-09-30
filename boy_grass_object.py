@@ -52,8 +52,12 @@ class Ball:
             self.image = load_image('ball41x41.png')
             self.size = 41
 
-            self.x = random.randint(100, 700)
-            self.speed = random.randint(1, 10)
+        self.x = random.randint(50, 750)
+        self.y = 599
+
+        self.speed = random.randint(5, 15)
+
+
 
 def update(self):
         self.speed = random.randint(1, 10)
