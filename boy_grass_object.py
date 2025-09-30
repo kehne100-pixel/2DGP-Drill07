@@ -27,6 +27,8 @@ class Boy:
     def update(self):
         self.frame = (self.frame + 1) % 8
         self.x += 5
+        if self.x > 800:
+            self.x = 0
 
     def draw(self):
         frame_width = self.image.w // 8
@@ -98,7 +100,8 @@ def reset_world():
     world += team
     zombie = Zombie()
     world.append(zombie)
-    ball = [Ball() for _ in range(20)]
+    balls = [Ball() for _ in range(20)]
+    world += balls
 
 
 reset_world()
