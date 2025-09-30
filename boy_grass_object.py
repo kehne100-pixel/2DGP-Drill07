@@ -86,10 +86,7 @@ def handle_events():
             running = False
 
 
-open_canvas()
-running = True
-world = []
-reset_world()
+
 
 def reset_world():
     global world
@@ -115,6 +112,11 @@ def render_world():
     for game_object in world:
         game_object.draw()
     update_canvas()
+
+open_canvas()
+running = True
+world = []
+reset_world()
 
 while running:
     update_world()
