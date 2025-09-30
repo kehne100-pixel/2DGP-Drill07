@@ -1,7 +1,6 @@
 from pico2d import *
 import random
 
-
 class Ball:
     def __init__(self):
         if random.randint(0, 1) == 0:
