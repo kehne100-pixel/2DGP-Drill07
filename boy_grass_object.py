@@ -45,10 +45,25 @@ class Grass:
 
 class Ball:
     def __init__(self):
-        self.image = load_image('ball21x21.png')
-        self.image = load_image('ball41x41.png')
-        self.y = 599
-        self.x = random.randint(100, 700)
+        if random.randint(0, 1) == 0:
+            self.image = load_image('ball21x21.png')
+            self.size = 21
+        else:
+            self.image = load_image('ball41x41.png')
+            self.size = 41
+
+            self.x = random.randint(100, 700)
+            self.speed = random.randint(1, 10)
+
+def update(self):
+        self.speed = random.randint(1, 10)
+
+
+
+
+def draw(self):
+    self.image.draw(self.x, self.y)
+
 
 
 def handle_events():
