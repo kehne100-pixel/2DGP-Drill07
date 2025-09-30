@@ -46,8 +46,9 @@ class Grass:
 class Ball:
     def __init__(self):
         self.image = load_image('ball21x21.png')
-
-
+        self.image = load_image('ball41x41.png')
+        self.y = 599
+        self.x = random.randint(100, 700)
 
 
 def handle_events():
@@ -70,9 +71,11 @@ def reset_world():
     grass = Grass()
     world.append(grass)
     team = [Boy() for _ in range(11)]
-    world.extend(team)
+    world += team
     zombie = Zombie()
     world.append(zombie)
+    ball = [Ball() for _ in range(20)]
+
 
 reset_world()
 
