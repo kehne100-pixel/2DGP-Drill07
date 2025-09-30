@@ -60,7 +60,11 @@ class Ball:
 
 
 def update(self):
-        self.speed = random.randint(1, 10)
+        if self.y > self.size // 2 + 30:
+            self.y -= self.speed
+
+            if self.y < self.size // 2 + 30:
+                self.y = self.size // 2 + 30
 
 
 
@@ -79,10 +83,11 @@ def handle_events():
         elif event.type == SDL_KEYDOWN and event.key == SDLK_ESCAPE:
             running = False
 
-open_canvas()
 
+open_canvas()
 running = True
 world = []
+reset_world()
 
 def reset_world():
     global world
